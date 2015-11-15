@@ -1,0 +1,1 @@
+There are a variety of structures in the game. It is boring with only one view, with the same blocks every time, isn't it? That is why templates are made. Templates change the blocks on a structure (depending on which template you have) and make it look better. Templates are best good for making structures match biomes.
