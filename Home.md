@@ -12,6 +12,7 @@ When you accomplish all of these goals, you are truly trustworthy. The following
 
 
    Statistic Properties:
+
       - Culture:
       - Hammers:
       - Beakers:
@@ -19,18 +20,26 @@ When you accomplish all of these goals, you are truly trustworthy. The following
       - Upkeep:
       - Coins:
 
+
    Structures:
+
       - Lab:
       - Shipyard:
 
+
    Wonders:
+
       - Coliseum:
 
+
    Perks:
+
       - Fun Perks:
       - Template Perks:
 
+
    War:
+
       - Anti-Cheat:
       - Regular Time vs. War Time:
       - War Mechanics:
