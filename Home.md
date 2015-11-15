@@ -14,16 +14,22 @@ When you accomplish all of these goals, you are truly trustworthy. The following
    Statistic Properties:
 
       - Culture: [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
+
       - Hammers:
+
       - Beakers:
+
       - Growth:
+
       - Upkeep:
+
       - Coins:
 
 
    Structures:
 
       - Lab:
+
       - Shipyard:
 
 
@@ -35,11 +41,14 @@ When you accomplish all of these goals, you are truly trustworthy. The following
    Perks:
 
       - Fun Perks:
+
       - Template Perks:
 
 
    War:
 
       - Anti-Cheat:
+
       - Regular Time vs. War Time:
+
       - War Mechanics:
