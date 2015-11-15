@@ -12,19 +12,8 @@ When you accomplish all of these goals, you are truly trustworthy. The following
 
 
    Statistic Properties:
-      
+
       [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
-
-
-      - Hammers:
-
-      - Beakers:
-
-      - Growth:
-
-      - Upkeep:
-
-      - Coins:
 
 
    Structures:
