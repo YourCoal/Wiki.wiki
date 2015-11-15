@@ -1,0 +1,1 @@
+A farm uses a town's [Growth](https://github.com/YourCoal/Wiki/wiki/Growth) rate in order to grow.
