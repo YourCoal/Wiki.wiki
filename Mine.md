@@ -1,0 +1,1 @@
+The mine is a structure that gives hammers. The higher the level, the more you will get. More Coming Soon!
