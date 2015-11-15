@@ -1,0 +1,1 @@
+If you are at war or caught hacking, you will be required to use anti-cheat. More about it will be coming soon, as we are in the process of updating it.
