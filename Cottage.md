@@ -1,0 +1,1 @@
+The cottage is a structure that gives coins hourly. The higher the level, the more coins you can get. More Coming Soon!
