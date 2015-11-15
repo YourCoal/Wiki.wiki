@@ -1,6 +1,15 @@
 --------------------
 Rapide Gaming Network
 
+Server IP: MC.RapideGaming.com
+
+Servers:
+
+  - Lobby with Spleef, TNTRun, and Slot Machines
+  - Creative (32x32 plots, free build!)
+  - CivCraft1 (Custom CivCraft Round 3)
+  - CivCraft2 (Phase8 CivCraft Round 1)
+  - Factions (Coming Soon for Round 2)
 
 Staff:
 
