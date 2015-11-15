@@ -31,7 +31,7 @@ Structures:
 
 Wonders:
 
-   - Colosseum:
+   - Colosseum
 
 
 Perks:
@@ -43,5 +43,5 @@ Perks:
 War:
 
    - [Anti-Cheat](https://github.com/YourCoal/Wiki/wiki/Anti-Cheat)
-   - Regular Time vs. War Time:
-   - War Mechanics:
+   - Regular Time vs. War Time
+   - War Mechanics
