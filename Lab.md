@@ -1,0 +1,1 @@
+The lab is a structure that gives beakers. The higher the level, the more you will get. More Coming Soon!
