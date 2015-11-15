@@ -1,0 +1,36 @@
+Do you think that you can become the best?  Survive from beginning to end?  Defeat civilizations?  Create professional alliances?  When conquered, you will join forces with your rivals and become victorious?  Use your resources sparingly to advance quicker?  You now are starting the adventure that can answer these questions. Here are your goals:
+
+
+   - Collect a storage of materials
+   - Own your own town that you are mayor of
+   - Will make true alliances and help each other in times of needs
+   - Actually use trade goodies to trade with others
+   - When taken by an enemy, you will not quit
+
+
+When you accomplish all of these goals, you are truly trustworthy. The following links below are important for you to learn what you need to accomplish success. Good luck to you.
+
+
+   Statistic Properties:
+      - Culture:
+      - Hammers:
+      - Beakers:
+      - Growth:
+      - Upkeep:
+      - Coins:
+
+   Structures:
+      - Lab:
+      - Shipyard:
+
+   Wonders:
+      - Coliseum:
+
+   Perks:
+      - Fun Perks:
+      - Template Perks:
+
+   War:
+      - Anti-Cheat:
+      - Regular Time vs. War Time:
+      - War Mechanics:
