@@ -15,8 +15,8 @@ Statistic Properties:
 
    - [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
    - [Hammers](https://github.com/YourCoal/Wiki/wiki/Hammers)
-   - Beakers:
-   - Growth:
+   - [Beakers](https://github.com/YourCoal/Wiki/wiki/Beakers)
+   - [Growth](https://github.com/YourCoal/Wiki/wiki/Growth)
    - Upkeep:
    - Coins:
 
