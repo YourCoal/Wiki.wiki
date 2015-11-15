@@ -29,7 +29,7 @@ When you accomplish all of these goals, you are truly trustworthy. The following
 
    Wonders:
 
-      - Coliseum:
+      - Colosseum:
 
 
    Perks:
