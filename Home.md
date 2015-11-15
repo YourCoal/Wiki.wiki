@@ -34,8 +34,8 @@ Wonders:
 
 Perks:
 
-   - Fun Perks:
-   - Template Perks:
+   - [Fun Perks](https://github.com/YourCoal/Wiki/wiki/FunPerks)
+   - [Template Perks](https://github.com/YourCoal/Wiki/wiki/TemplatePerks)
 
 
 War:
