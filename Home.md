@@ -17,15 +17,16 @@ Statistic Properties:
    - [Hammers](https://github.com/YourCoal/Wiki/wiki/Hammers)
    - [Beakers](https://github.com/YourCoal/Wiki/wiki/Beakers)
    - [Growth](https://github.com/YourCoal/Wiki/wiki/Growth)
-   - Upkeep:
-   - Coins:
+   - Upkeep
+   - Coins
 
 
 Structures:
 
-   - Lab:
+   - Lab
    - [Library](https://github.com/YourCoal/Wiki/wiki/Library)
-   - Shipyard:
+   - Shipyard
+   - [Defense Structures](https://github.com/YourCoal/Wiki/wiki/Defense-Structures)
 
 
 Wonders:
