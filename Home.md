@@ -24,6 +24,7 @@ Statistic Properties:
 Structures:
 
    - Lab:
+   - [Library](https://github.com/YourCoal/Wiki/wiki/Library)
    - Shipyard:
 
 
