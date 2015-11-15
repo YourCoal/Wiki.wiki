@@ -11,34 +11,30 @@ Do you think that you can become the best?  Survive from beginning to end?  Defe
 When you accomplish all of these goals, you are truly trustworthy. The following links below are important for you to learn what you need to accomplish success. Good luck to you.
 
 
-   Statistic Properties:
+Statistic Properties:
 
-      [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
-
-
-   Structures:
-
-      - Lab:
-
-      - Shipyard:
+   [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
 
 
-   Wonders:
+Structures:
 
-      - Colosseum:
-
-
-   Perks:
-
-      - Fun Perks:
-
-      - Template Perks:
+   - Lab:
+   - Shipyard:
 
 
-   War:
+Wonders:
 
-      - Anti-Cheat:
+   - Colosseum:
 
-      - Regular Time vs. War Time:
 
-      - War Mechanics:
+Perks:
+
+   - Fun Perks:
+   - Template Perks:
+
+
+War:
+
+   - Anti-Cheat:
+   - Regular Time vs. War Time:
+   - War Mechanics:
