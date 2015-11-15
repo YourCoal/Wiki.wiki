@@ -23,6 +23,7 @@ Statistic Properties:
 
 Structures:
 
+   - [Global Market](https://github.com/YourCoal/Wiki/wiki/Global-Market)
    - Lab
    - [Library](https://github.com/YourCoal/Wiki/wiki/Library)
    - Shipyard
