@@ -23,6 +23,7 @@ Statistic Properties:
 
 Structures:
 
+   - [Cottage](https://github.com/YourCoal/Wiki/wiki/Cottage)
    - [Farm](https://github.com/YourCoal/Wiki/wiki/Farm)
    - [Global Market](https://github.com/YourCoal/Wiki/wiki/Global-Market)
    - [Lab](https://github.com/YourCoal/Wiki/wiki/Lab)
