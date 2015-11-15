@@ -13,7 +13,9 @@ When you accomplish all of these goals, you are truly trustworthy. The following
 
 Statistic Properties:
 
-   [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
+   - [Culture](https://github.com/YourCoal/Wiki/wiki/Culture)
+   - [Hammers](https://github.com/YourCoal/Wiki/wiki/Hammers)
+
 
 
 Structures:
@@ -22,15 +24,18 @@ Structures:
    - Shipyard:
 
 
+
 Wonders:
 
    - Colosseum:
+
 
 
 Perks:
 
    - Fun Perks:
    - Template Perks:
+
 
 
 War:
