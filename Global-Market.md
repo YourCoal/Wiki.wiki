@@ -1,0 +1,1 @@
+The global market allows for you to buy/sell items at a price that is calculated by the amount of people buying/selling the items. Items are in the market by choice of the developer, and can be changed during the round at any time.
