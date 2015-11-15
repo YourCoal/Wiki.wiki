@@ -40,6 +40,6 @@ Perks:
 
 War:
 
-   - Anti-Cheat:
+   - [Anti-Cheat](https://github.com/YourCoal/Wiki/wiki/Anti-Cheat)
    - Regular Time vs. War Time:
    - War Mechanics:
