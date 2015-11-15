@@ -1,0 +1,1 @@
+Hammers are used in the game in order to build structures.
