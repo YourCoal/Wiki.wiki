@@ -25,8 +25,9 @@ Structures:
 
    - [Farm](https://github.com/YourCoal/Wiki/wiki/Farm)
    - [Global Market](https://github.com/YourCoal/Wiki/wiki/Global-Market)
-   - Lab
+   - [Lab](https://github.com/YourCoal/Wiki/wiki/Lab)
    - [Library](https://github.com/YourCoal/Wiki/wiki/Library)
+   - [Mine](https://github.com/YourCoal/Wiki/wiki/Mine)
    - Shipyard
    - [Defense Structures](https://github.com/YourCoal/Wiki/wiki/Defense-Structures)
 
