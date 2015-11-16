@@ -29,7 +29,7 @@ Structures:
    - [Lab](https://github.com/YourCoal/Wiki/wiki/Lab)
    - [Library](https://github.com/YourCoal/Wiki/wiki/Library)
    - [Mine](https://github.com/YourCoal/Wiki/wiki/Mine)
-   - Shipyard
+   - [Shipyard](https://github.com/YourCoal/Wiki/wiki/Shipyard)
    - [Defense Structures](https://github.com/YourCoal/Wiki/wiki/Defense-Structures)
 
 
