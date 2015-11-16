@@ -1,1 +1,4 @@
-Coming soon 
+The Shipyard is a structure that is required to build a fishing boat, but also can gain you growth. You will input seeds in order to produce this growth. 
+
+  - Level 1: 2 seeds for 24 hours
+  - Level 2: 4 seeds for 48 hours
