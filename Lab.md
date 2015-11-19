@@ -1,4 +1,4 @@
-The lab is a structure that gives beakers. The higher the level, the more you will get.
+The lab is a structure that gives [beakers](https://github.com/YourCoal/Wiki/wiki/Beakers). The higher the level, the more [beakers](https://github.com/YourCoal/Wiki/wiki/Beakers) you will get.
 
 Lab Levels:
 
