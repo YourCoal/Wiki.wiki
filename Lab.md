@@ -1,6 +1,12 @@
 The lab is a structure that gives beakers. The higher the level, the more you will get.
 
 Lab Levels:
+
+    - level: Example
+    - beakers: 10.0
+    - amount: # of raw fish consumed
+    - count: hours before leveling up
+
     - level: 1
     - beakers: 50.0
     - amount: 2
