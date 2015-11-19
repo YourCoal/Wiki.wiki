@@ -4,7 +4,7 @@ Mine Levels:
 
     - level: Example
     - hammers: 10.0
-    - amount: # of raw fish consumed
+    - amount: # of redstone consumed
     - count: hours before leveling up
 
     - level: 1
