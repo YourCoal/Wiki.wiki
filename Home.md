@@ -44,6 +44,11 @@ Perks:
    - [Template Perks](https://github.com/YourCoal/Wiki/wiki/TemplatePerks)
 
 
+Mobs:
+
+   - [Behemoth](https://github.com/YourCoal/Wiki/wiki/Behemoth)
+
+
 War:
 
    - [Anti-Cheat](https://github.com/YourCoal/Wiki/wiki/Anti-Cheat)
