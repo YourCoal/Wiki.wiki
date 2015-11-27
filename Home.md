@@ -14,7 +14,7 @@ When you accomplish all of these goals, you are truly trustworthy. The following
 Misc Topics:
 
    - [Governments](https://github.com/YourCoal/Wiki/wiki/Governments)
-   - [Trade Goods](https://github.com/YourCoal/Wiki/wiki/Trade_Goods)
+   - [Trade Goods](https://github.com/YourCoal/Wiki/wiki/Trade-Goods)
 
 
 Statistic Properties:
