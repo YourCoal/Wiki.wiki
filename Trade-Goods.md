@@ -1,31 +1,35 @@
-land_goods:
- - id: 'good:aluminum'
+Land Goods:
+
    name: Aluminum
+
    value: 100.0
+
    buffs: 'buff_advanced_mining, buff_construction'
-   material: 167
-   material_data: 0
+
 #
- - id: 'good:bananas'
+
    name: Bananas
+
    value: 100.0
+
    buffs: 'buff_year_of_plenty'
-   material: 351
-   material_data: 11
+
 #
- - id: 'good:cocoa'
+
    name: Cocoa
+
    value: 100.0
+
    buffs: 'buff_rush, buff_noanarchy'
-   material: 351
-   material_data: 3
+
 #
- - id: 'good:copper'
+
    name: Copper
+
    value: 100.0
+
    buffs: 'buff_construction, buff_advanced_mining'
-   material: 369
-   material_data: 0
+
 #
  - id: 'good:corn'
    name: Corn
