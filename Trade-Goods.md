@@ -1,244 +1,37 @@
-Land Goods:
+**Land Goodies:**
+Aluminium - 100 coins/hr   Advanced Mining, Construction
+Bananas - 100 coins/hr   Year of Plenty
+Cocoa - 100 coins/hr   Rush, No Anarchy
+Copper - 100 coins/hr   Construction, Advanced Mining
+Corn - 100 coins/hr   Year of Plenty
+Cotton - 100 coins/hr   Monopoly, Dirty Money
+Fossils - 100 coins/hr   Rush, Extraction, Advanced Testing
+Gems - 100 coins/hr   Monopoly, Year of Plenty, Barter
+Grapes - 100 coins/hr   Hedonism, No Anarchy
+Guarana - 100 coins/hr   Medecine, Year of Plenty
+Herbs - 100 coins/hr   Medecine, Innovation, Advanced Testing
+Horses - 100 coins/hr   Barter, Dirty Money
+Incense - 100 coins/hr   No Anarchy, Medecine
+Ivory - 100 coins/hr   Hedonism, Dirty Money, Medecine
+Limestone - 100 coins/hr   Advanced Mining, Extraction
+Marble - 100 coins/hr   Barricade, Construction
+Oil - 100 coins/hr   Innovation, Advanced Mining, Extraction, Fire Bomb
+Pelts - 100 coins/hr   Fine Arts, Barter
+Poultry - 100 coins/hr   Year of Plenty
+Silk - 100 coins/hr   Hedonsim, Fine Art
+Silver - 100 coins/hr   Monopoly, Extraction
+Soapstone - 100 coins/hr   Advanced Testing, Construction
+Spice - 100 coins/hr   Year of Plenty, Preservative
+Tobacco - 100 coins/hr   Dirty Money, Espionage, Hedonism
 
-   name: Aluminum
-
-   value: 100.0
-
-   buffs: 'buff_advanced_mining, buff_construction'
-
-#
-
-   name: Bananas
-
-   value: 100.0
-
-   buffs: 'buff_year_of_plenty'
-
-#
-
-   name: Cocoa
-
-   value: 100.0
-
-   buffs: 'buff_rush, buff_noanarchy'
-
-#
-
-   name: Copper
-
-   value: 100.0
-
-   buffs: 'buff_construction, buff_advanced_mining'
-
-#
- - id: 'good:corn'
-   name: Corn
-   value: 100.0
-   buffs: 'buff_year_of_plenty'
-   material: 425
-   material_data: 11
-#
- - id: 'good:cotton'
-   name: Cotton
-   value: 100.0
-   buffs: 'buff_monopoly, buff_dirty_money'
-   material: 351
-   material_data: 15
-#
- - id: 'good:fossils'
-   name: Fossils
-   value: 100.0
-   buffs: 'buff_rush, buff_extraction, buff_advanced_testing'
-   material: 88
-   material_data: 0
-#
- - id: 'good:gems'
-   name: Gems
-   value: 100.0
-   buffs: 'buff_monopoly, buff_year_of_plenty, buff_barter'
-   material: 388
-   material_data: 0
-#
- - id: 'good:grapes'
-   name: Grapes
-   value: 100.0
-   buffs: 'buff_hedonism, buff_noanarchy'
-   material: 351
-   material_data: 2
-#
- - id: 'good:guarana'
-   name: Guarana
-   value: 100.0
-   buffs: 'buff_medecine, buff_year_of_plenty'
-   material: 351
-   material_data: 1
-#
- - id: 'good:herbs'
-   name: Herbs
-   value: 100.0
-   buffs: 'buff_medecine, buff_innovation, buff_advanced_testing'
-   material: 175
-   material_data: 3
-#
- - id: 'good:horses'
-   name: Horses
-   value: 100.0
-   buffs: 'buff_barter, buff_dirty_money'
-   material: 329
-   material_data: 0
-#
- - id: 'good:incense'
-   name: Incense
-   value: 100.0
-   buffs: 'buff_noanarchy, buff_medecine'
-   material: 362
-   material_data: 0
-#
- - id: 'good:ivory'
-   name: Ivory
-   value: 100.0
-   buffs: 'buff_hedonism, buff_dirty_money, buff_medecine'
-   material: 406
-   material_data: 0
-#
- - id: 'good:limestone'
-   name: Limestone
-   value: 100.0
-   buffs: 'buff_advanced_mining buff_extraction'
-   material: 24
-   material_data: 0
-#
- - id: 'good:marble'
-   name: Marble
-   value: 100.0
-   buffs: 'buff_barricade, buff_construction'
-   material: 155
-   material_data: 0
-#
- - id: 'good:oil'
-   name: Oil
-   value: 100.0
-   buffs: 'buff_innovation, buff_advanced_mining, buff_extraction, buff_fire_bomb'
-   material: 351
-   material_data: 0
-#
- - id: 'good:pelts'
-   name: Pelts
-   value: 100.0
-   buffs: 'buff_fine_art, buff_barter'
-   material: 415
-   material_data: 0
-#
- - id: 'good:poultry'
-   name: Poultry
-   value: 100.0
-   buffs: 'buff_year_of_plenty'
-   material: 365
-   material_data: 0
-#
- - id: 'good:silk'
-   name: Silk
-   value: 100.0
-   buffs: 'buff_hedonism, buff_fine_art'
-   material: 287
-   material_data: 0
-#
- - id: 'good:silver'
-   name: Silver
-   value: 100.0
-   buffs: 'buff_monopoly, buff_extraction'
-   material: 265
-   material_data: 0
-#
- - id: 'good:soapstone'
-   name: Soapstone
-   value: 100.0
-   buffs: 'buff_advanced_testing, buff_construction'
-   material: 159
-   material_data: 9
-#
- - id: 'good:spice'
-   name: Spice
-   value: 100.0
-   buffs: 'buff_year_of_plenty, buff_preservative'
-   material: 295
-   material_data: 0
-#
- - id: 'good:tobacco'
-   name: Tobacco
-   value: 100.0
-   buffs: 'buff_dirty_money, buff_espionage, buff_hedonism'
-   material: 338
-   material_data: 0
-#
-#=====> Spawnable Water Trade Goods <=====#
-water_goods:
- - id: 'good:calamari'
-   name: Calamari
-   value: 100.0
-   buffs: 'buff_hedonism, buff_fishing'
-   material: 350
-   material_data: 1
-#
- - id: 'good:crabs'
-   name: Crabs
-   value: 100.0
-   buffs: 'buff_fishing, buff_sabotage'
-   material: 376
-   material_data: 0
-#
- - id: 'good:dyes'
-   name: Dyes
-   value: 100.0
-   buffs: 'buff_fine_art'
-   material: 281
-   material_data: 0
-#
- - id: 'good:pearls'
-   name: Pearls
-   value: 100.0
-   buffs: 'buff_greed, buff_monopoly'
-   material: 332
-   material_data: 0
-#
- - id: 'good:salmon'
-   name: Salmon
-   value: 100.0
-   buffs: 'buff_fishing'
-   material: 349
-   material_data: 1
-#
- - id: 'good:salt'
-   name: Salt
-   value: 100.0
-   buffs: 'buff_preservative, buff_sabotage'
-   material: 353
-   material_data: 0
-#
- - id: 'good:shrimp'
-   name: Shrimp
-   value: 100.0
-   buffs: 'buff_fishing'
-   material: 375
-   material_data: 0
-#
- - id: 'good:soap'
-   name: Soap
-   value: 100.0
-   buffs: 'buff_innovation'
-   material: 44
-   material_data: 7
-#
- - id: 'good:tuna'
-   name: Tuna
-   value: 100.0
-   buffs: 'buff_fishing'
-   material: 349
-   material_data: 0
-#
- - id: 'good:whales'
-   name: Whales
-   value: 100.0
-   buffs: 'buff_advanced_testing, buff_barricade'
-   material: 423
-   material_data: 0
+**Water Goodies:**
+Calamari - 100 coins/hr   Hedonism, Fishing
+Crabs - 100 coins/hr   Fishing, Sabotage
+Dyes - 100 coins/hr   Fine Art
+Pearls - 100 coins/hr   Greed, Monopoly
+Salmon - 100 coins/hr   Fishing
+Salt - 100 coins/hr   Preservative, Sabotage
+Shrimp - 100 coins/hr   Fishing
+Soap - 100 coins/hr   Innovation
+Tuna - 100 coins/hr   Fishing
+Whales - 100 coins/hr Advanced Testing, Barricade
