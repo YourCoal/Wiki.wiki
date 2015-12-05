@@ -74,23 +74,43 @@ Whales - 100 coins/hr Advanced Testing, Barricade
 **Buffs**
 
 Advanced Mining: Increases mine output by 50%, stacks.
+
 Advanced Testing: Increases lab output by 50%, stacks.
+
 Barricade: Increases HP of defensive structures by 50%.
+
 Barter: Increases the bank exchange rate by 5%, stacks.
+
 Construction: Increases a towns hammers by 100, stacks.
+
 Dirty Money: Increases the chance in the steal treasury spy mission by 50%.
+
 Espionage: Increases the chance to succeed in the poison granary and incite riots missions.
+
 Extraction: Increases trommels' chance of goodies by 50%.
+
 Fine Art: Increases the culture output of a town by 25%.
+
 Fire Bomb: Increases damage of towers by 10% and arrow towers shoot flaming arrows.
+
 Fishing: 1 raw fish = 2 bread in granaries.
+
 Greed: Increases bank interest rate by 10%.
+
 Hedonism: +3 happiness, stacks.
+
 Innovation: Increases beaker rate by 10%, stacks.
+
 Medicine: Decreases respawn time by 50 seconds during war.
+
 Monopoly: Increases coin output from trades by 3%, stacks.
+
 No anarchy: No anarchy period while switching governments.
+
 Preservative: Reduces consumption of cottages by 50%.
+
 Rush: Reduces hammer cost of all structures, wonders and improvements by 15%.
+
 Sabotage: Increases effectiveness of sabotage missions by 50%
+
 Year of Plenty: Increases growth rate of farms by 20%, stacks.
