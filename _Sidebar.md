@@ -5,11 +5,10 @@ Server IP: MC.RapideGaming.com
 
 Servers:
 
-  - Lobby with Spleef, TNTRun, and Slot Machines
-  - Creative (32x32 plots, free build!)
-  - CivCraft1 (Custom CivCraft Round 3)
-  - CivCraft2 (Phase8 CivCraft Round 1)
-  - Survival (Coming Dec. 2)
+  - Lobby - Minigames
+  - Creative - 32x32 plots, free build!
+  - CivCraft - Custom CivCraft Round 3
+  - Survival - Minecraft, vanilla, with essentials
 
 Staff:
 
